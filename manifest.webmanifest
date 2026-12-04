@@ -1,0 +1,17 @@
+{
+  "name": "Theo dõi chỉ tiêu NQ HĐND xã và TP giao – xã Lương Minh",
+  "short_name": "Chỉ tiêu xã",
+  "description": "Theo dõi kết quả thực hiện chỉ tiêu Nghị quyết HĐND xã và chỉ tiêu Thành phố giao; chạy không cần mạng.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f7fa",
+  "theme_color": "#b3261e",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
